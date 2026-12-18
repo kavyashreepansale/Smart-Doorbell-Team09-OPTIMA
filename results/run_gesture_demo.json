@@ -1,0 +1,31 @@
+{
+  "run_id": "ges_1355b759",
+  "timestamp": "2026-12-18T20:31:43.447358+00:00",
+  "execution_mode": "laptop_demo",
+  "battery": null,
+  "audio": null,
+  "gesture": {
+    "input_source": "dataset_sample",
+    "prediction": {
+      "predicted_class": "idle",
+      "confidence": 0.5925,
+      "model_name": "ptq8",
+      "model_kind": "int8",
+      "weight_bits": 8,
+      "scores": {
+        "idle": 1.81,
+        "wave": -2.549,
+        "circle": 0.4158,
+        "shake": -3.5686,
+        "knock": 0.9476,
+        "tilt": -6.2367
+      },
+      "window_id": 28,
+      "true_label": "knock",
+      "is_correct": false
+    },
+    "status": "success",
+    "error": null
+  },
+  "decision": null
+}

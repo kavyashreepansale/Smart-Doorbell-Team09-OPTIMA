@@ -1,0 +1,29 @@
+{
+  "run_id": "aud_15968944",
+  "timestamp": "2026-12-18T20:31:43.444219+00:00",
+  "execution_mode": "laptop_demo",
+  "battery": null,
+  "audio": {
+    "input_source": "dataset_sample",
+    "prediction": {
+      "predicted_class": "on",
+      "confidence": 0.508,
+      "centroid_distances": {
+        "on": 16.014,
+        "off": 21.987,
+        "stop": 69.176,
+        "go": 54.764,
+        "_unknown": 103.836,
+        "_silence": 181.45
+      },
+      "clip_id": 16,
+      "true_label": "on",
+      "split": "test",
+      "is_correct": true
+    },
+    "status": "success",
+    "error": null
+  },
+  "gesture": null,
+  "decision": null
+}

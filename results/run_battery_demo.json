@@ -1,0 +1,25 @@
+{
+  "run_id": "bat_95cba6dd",
+  "timestamp": "2026-12-18T20:31:43.441563+00:00",
+  "execution_mode": "laptop_demo",
+  "battery": {
+    "input": {
+      "battery_v": 3.86,
+      "temp_c": 28.0,
+      "rings_per_day": 5.0,
+      "wifi_rssi_dbm": -66.0,
+      "age_months": 22.0
+    },
+    "prediction": {
+      "days_left": 108.07,
+      "health_status": "GOOD",
+      "model_val_mae_days": 3.46,
+      "team": 9
+    },
+    "status": "success",
+    "error": null
+  },
+  "audio": null,
+  "gesture": null,
+  "decision": null
+}

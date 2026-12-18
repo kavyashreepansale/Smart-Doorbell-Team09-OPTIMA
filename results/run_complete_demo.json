@@ -1,0 +1,73 @@
+{
+  "run_id": "run_0a9ac12628",
+  "timestamp": "2026-12-18T20:31:43.450029+00:00",
+  "execution_mode": "laptop_demo",
+  "battery": {
+    "input": {
+      "battery_v": 3.86,
+      "temp_c": 28.0,
+      "rings_per_day": 5.0,
+      "wifi_rssi_dbm": -66.0,
+      "age_months": 22.0
+    },
+    "prediction": {
+      "days_left": 108.07,
+      "health_status": "GOOD",
+      "model_val_mae_days": 3.46,
+      "team": 9
+    },
+    "status": "success",
+    "error": null
+  },
+  "audio": {
+    "input_source": "dataset_sample",
+    "prediction": {
+      "predicted_class": "on",
+      "confidence": 0.508,
+      "centroid_distances": {
+        "on": 16.014,
+        "off": 21.987,
+        "stop": 69.176,
+        "go": 54.764,
+        "_unknown": 103.836,
+        "_silence": 181.45
+      },
+      "clip_id": 16,
+      "true_label": "on",
+      "split": "test",
+      "is_correct": true
+    },
+    "status": "success",
+    "error": null
+  },
+  "gesture": {
+    "input_source": "dataset_sample",
+    "prediction": {
+      "predicted_class": "wave",
+      "confidence": 0.9999,
+      "model_name": "ptq8",
+      "model_kind": "int8",
+      "weight_bits": 8,
+      "scores": {
+        "idle": -5.2126,
+        "wave": 8.1921,
+        "circle": -2.8267,
+        "shake": -1.2547,
+        "knock": -6.385,
+        "tilt": -6.695
+      },
+      "window_id": 37,
+      "true_label": "wave",
+      "is_correct": true
+    },
+    "status": "success",
+    "error": null
+  },
+  "decision": {
+    "action": "RING_AND_WELCOME",
+    "priority": "high",
+    "battery_advisory": "GOOD (108.1 days left)",
+    "reason": "Multi-modal confirmation: audio='on' + gesture='wave'.",
+    "rule_id": "RULE_04_MULTIMODAL_RING"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-18T20:31:43.465541+00:00",
+  "board_connected": false,
+  "detected_ports": [
+    {
+      "device": "COM5",
+      "description": "Standard Serial over Bluetooth link (COM5)",
+      "hwid": "BTHENUM\\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\\8&396D9496&0&000000000000_00000000"
+    },
+    {
+      "device": "COM4",
+      "description": "Standard Serial over Bluetooth link (COM4)",
+      "hwid": "BTHENUM\\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\\8&396D9496&0&C157A4083609_C00000000"
+    }
+  ],
+  "selected_port": null,
+  "command_used": "PING / INFO",
+  "response_received": null,
+  "firmware_identifier": null,
+  "error": "No ESP32-S3 USB/UART COM port detected. Detected ports: ['COM5 (Standard Serial over Bluetooth link (COM5))', 'COM4 (Standard Serial over Bluetooth link (COM4))']"
+}
